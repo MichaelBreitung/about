@@ -1,0 +1,52 @@
+{% from "../macros/get-base-page-url.njk" import getBasePageUrl %}
+{% from "../macros/get-page-image.njk" import getPageImage %}
+{% set page_canonical = page.url | removeSlashAtBeginning %}
+{% if page_image is not defined or page_image_width is not defined or page_image_height is not defined %}
+{% set page_image_data = content | getPageImageData(page.url, page_image) %}
+{% set page_image = page_image_data.image %} 
+{% set page_image_width = page_image_data.width %}
+{% set page_image_height = page_image_data.height %}
+{% endif %}
+<!DOCTYPE html>
+{% if german is defined %}
+{% set parts_folder = "parts/de" %}
+<html lang="de">
+{% else %}
+{% set parts_folder = "parts/en" %}
+<html lang="en">
+{% endif %}
+  <head>
+    {% include "../" ~ parts_folder ~ "/head.njk" %}
+    {% block meta %}{% endblock %}
+    {% block styles %}{% endblock %}
+  </head>
+  <body>
+    {% include "../parts/header.njk" %}
+    {% include "../parts/select-bar.njk" %}
+    <main>
+      {% block before %}{% endblock %}
+      {% block gallery %}{% endblock %}
+      <div class="content pb-large">
+        {% block content %}{% endblock %}
+      </div>
+      {% block social %}{% endblock %}
+    </main>
+    <div class="glue-to-bottom">
+    {% block prints_available %}{% endblock %} 
+    {% include "../" ~ parts_folder ~ "/footer.njk" %}
+    </div>
+    {% include "../parts/scripts.njk" %}
+    {% block scripts %}
+    {% from "../macros/mibreit-lazy-loader.njk" import scriptLazyScroller %}
+    {{scriptLazyScroller(".content iframe", false)}}  
+    {% if image_before_after_as_plugin %}
+      {% include "../parts/mibreit-image-before-after-script.njk" %}
+    {% endif %}
+    {% from "../macros/mibreit-image-before-after.njk" import scriptImageBeforeAfter %}
+    {{scriptImageBeforeAfter(".content .mbiba__main")}}
+    {% endblock %}
+    {% from "../macros/mibreit-selector.njk" import scriptMibreitSelector %}
+    {{ scriptMibreitSelector(select_menu) }}
+    {% block lateScripts%}{% endblock %}
+  </body>
+</html>

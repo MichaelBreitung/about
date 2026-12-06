@@ -1,0 +1,78 @@
+@import "variables";
+
+main > .content {
+  .gsc-wrapper {
+    max-width: unset;
+  }
+  .gsc-control-cse {
+    background-color: $primary-background-color;
+    border: none;
+  }
+
+  .gs-imagePreviewArea {
+    z-index: unset !important;
+  }
+
+  .gsc-adBlock {
+    display: none;
+  }
+
+  .gsc-control-cse * {
+    background-color: $primary-background-color;
+    color: $primary-color;
+    border: none;
+  }
+
+  .gsc-control-cse svg {
+    fill: $primary-background-color;
+  }
+
+  .gsc-cursor-box * {
+    background-color: $primary-background-color !important;
+  }
+
+  .gsc-webResult.gsc-result a {
+    color: $primary-accent-color !important;
+
+    b {
+      color: $primary-accent-color !important;
+    }
+  }
+
+  .gsc-webResult.gsc-result a:visited {
+    color: $primary-accent-color !important;
+  }
+
+  .gsc-webResult.gsc-result:hover {
+    background-color: $primary-background-color;
+    border: none;
+  }
+
+  .gsc-webResult.gsc-result,
+  .gsc-results .gsc-imageResult {
+    background-color: $primary-background-color;
+    border: none;
+  }
+
+  .gsc-tabHeader.gsc-tabhActive,
+  .gsc-refinementHeader.gsc-refinementhActive {
+    color: $primary-background-color;
+    border-color: $primary-background-color;
+    background-color: $primary-color;
+  }
+  .gsc-tabHeader.gsc-tabhInactive,
+  .gsc-refinementHeader.gsc-refinementhInactive {
+    color: $primary-color;
+    border-color: $primary-color;
+    background-color: $primary-background-color;
+  }
+  .gsc-results .gsc-cursor-box .gsc-cursor-current-page {
+    color: $primary-color;
+    border: none;
+    background-color: $primary-background-color;
+  }
+
+  .gs-snippet {
+    color: $primary-color !important;
+  }
+}

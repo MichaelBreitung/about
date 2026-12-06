@@ -1,0 +1,11 @@
+.mbml__main {
+  margin-left: 1rem;
+  margin-right: 1rem;
+}
+
+@media (min-width: 961px) {
+  .mbml__main {
+    margin-left: 0;
+    margin-right: 0;
+  }
+}

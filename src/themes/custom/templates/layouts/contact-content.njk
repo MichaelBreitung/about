@@ -1,0 +1,12 @@
+{% extends "./main-layout.njk" %}
+{% block scripts %}
+  {{ super() }}
+  {% include "../parts/script-mibreit-contact.njk" %}
+  {{ scripts | safe }}
+{% endblock %}
+{% block before %}
+  {{ before | safe }}
+{% endblock %}
+{% block content %}   
+  {{ content | safe }}
+{% endblock %}  

@@ -1,0 +1,405 @@
+@import "variables";
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  font-size: 66%;
+  min-height: 100%;
+}
+
+body {
+  position: relative;
+  font:
+    1rem Helvetica,
+    Verdana,
+    "Open Sans",
+    Georgia;
+  color: $primary-color;
+  background-color: $primary-background-color;
+  border: none;
+  text-align: left;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: $primary-accent-color;
+  text-decoration: none;
+  transition: color $link-transition-time;
+}
+
+a:hover,
+a:focus {
+  color: $highlight-color;
+  outline: none;
+}
+
+h1 {
+  padding: 1.75em 1rem 1rem 1rem;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+h1:first-child,
+h1:first-of-type {
+  padding-top: 1em;
+}
+
+h2 {
+  padding: 1.5em 1rem 0.75rem 1rem;
+  font-size: 2.3rem;
+  font-weight: 700;
+}
+
+h3 {
+  padding: 1.25em 1rem 0.5rem 1rem;
+  font-size: 2.1rem;
+  font-weight: 700;
+}
+
+h4 {
+  padding: 1em 1rem 0.25rem 1rem;
+  font-size: 1.9rem;
+  font-weight: 400;
+}
+
+h5 {
+  padding: 1em 1rem 0 1rem;
+  font-size: 1.7rem;
+  font-weight: 400;
+}
+
+p {
+  padding: 0.7em 1rem 0 1rem;
+  font-size: 1.5rem;
+  line-height: 1.7;
+}
+
+small,
+.small {
+  padding: 0.7em 1rem 0 1rem;
+  font-size: 1.4rem;
+  display: inline-block;
+}
+
+ul {
+  font-size: 1.5rem;
+  padding: 0 0.5rem 0 2.5rem;
+}
+
+ol {
+  font-size: 1.5rem;
+  padding: 0 0.5rem 0 2.5rem;
+}
+
+li {
+  padding-top: 0.5em;
+  line-height: 1.6;
+}
+
+table {
+  margin-right: 1rem;
+  margin-left: 1rem;
+  td,
+  th {
+    font-size: 1.5rem;
+  }
+}
+
+iframe {
+  border: none;
+  display: block;
+  margin: auto;
+}
+
+form {
+  border: none;
+  font-size: 1.5rem;
+  line-height: 1.7;
+}
+
+input,
+textarea {
+  font-size: 1.4rem;
+  padding: 0.25rem;
+  box-sizing: border-box;
+  color: $secondary-color;
+  background-color: $secondary-background-color;
+}
+
+form input {
+  border: none;
+  color: $secondary-color;
+  background-color: $secondary-background-color;
+}
+
+form {
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus,
+  textarea:-webkit-autofill,
+  textarea:-webkit-autofill:hover,
+  textarea:-webkit-autofill:focus,
+  select:-webkit-autofill,
+  select:-webkit-autofill:hover,
+  select:-webkit-autofill:focus {
+    border: none;
+    -webkit-appearance: none;
+    -webkit-text-fill-color: $secondary-color;
+    -webkit-box-shadow: 0 0 0px 50rem $secondary-background-color inset;
+    transition: background-color 5000s ease-in-out 0s;
+  }
+}
+
+form input:focus {
+  background-color: $dark-background-color;
+  outline: none;
+}
+
+form input.error {
+  color: $secondary-color;
+  background-color: $error-color;
+}
+
+form label.error {
+  color: $error-color;
+}
+
+p.error,
+input.error,
+span.error {
+  color: $error-color;
+}
+
+form textarea {
+  border: none;
+  color: $secondary-color;
+  background-color: $secondary-background-color;
+}
+
+form textarea:focus {
+  background-color: $dark-background-color;
+  outline: none;
+}
+
+form input[type="checkbox"] {
+  height: 1.2rem;
+  width: 1.2rem;
+}
+
+select {
+  padding: 0.25rem;
+  box-sizing: border-box;
+  color: $secondary-color;
+  background-color: $secondary-background-color;
+  border: none;
+}
+
+button,
+a.button,
+input[type="submit"] {
+  appearance: button;
+  border: none;
+  background-color: $secondary-background-color;
+  border: 0.1rem solid $dark-background-color;
+  color: $secondary-color;
+  font-size: 1.5rem;
+  padding: 0.5rem 1rem;
+  text-align: center;
+  user-select: none;
+  cursor: pointer;
+
+  svg {
+    fill: $secondary-color;
+  }
+}
+
+button:focus-visible,
+a.button:focus-visible {
+  background-color: $secondary-accent-color;
+}
+
+/******* alignment ***********/
+/*****************************/
+
+.aligncenterflex {
+  display: flex;
+  margin: 0 auto;
+  justify-content: center;
+}
+
+.aligncenter {
+  display: block;
+  margin: auto;
+}
+
+.glue-to-bottom {
+  position: relative;
+  margin-top: auto;
+  margin-bottom: 0;
+}
+
+.textright {
+  text-align: right;
+}
+
+.table-align-top {
+  vertical-align: top;
+}
+
+/******* sizing **************/
+/*****************************/
+
+.width-small {
+  width: 12.5rem;
+  min-width: 12.5rem;
+}
+
+.fluid {
+  max-width: 100%;
+  height: auto;
+}
+
+.fluid-vertical {
+  max-height: 100%;
+  width: auto;
+}
+
+/******* flexgrid ************/
+/*****************************/
+.flex-horizontal {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.flex-vertical {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/******* spacing *************/
+/*****************************/
+.mt-tiny {
+  margin-top: 0.125rem;
+}
+
+.mt-small {
+  margin-top: 0.25rem;
+}
+
+.mt-normal {
+  margin-top: 0.5rem;
+}
+
+.mt-large {
+  margin-top: 1rem;
+}
+
+.mt-xlarge {
+  margin-top: 2rem;
+}
+
+.mr-tiny {
+  margin-right: 0.125rem;
+}
+
+.mr-small {
+  margin-right: 0.25rem;
+}
+
+.mr-normal {
+  margin-right: 0.5rem;
+}
+
+.mr-large {
+  margin-right: 1rem;
+}
+
+/******* padding *************/
+/*****************************/
+.pb-tiny {
+  padding-bottom: 0.125rem;
+}
+
+.pb-small {
+  padding-bottom: 0.25rem;
+}
+
+.pb-normal {
+  padding-bottom: 0.5rem;
+}
+
+.pt-normal {
+  padding-top: 0.5rem;
+}
+
+.pb-large {
+  padding-bottom: 1rem;
+}
+
+.pt-large {
+  padding-top: 1rem;
+}
+
+/******* video ***************/
+/*****************************/
+.video-container {
+  position: relative;
+  aspect-ratio: 1.778;
+  overflow: hidden;
+  margin: 1rem 0 0.5rem;
+}
+
+.video-container iframe,
+.video-container object,
+.video-container embed {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/******* image links *********/
+/*****************************/
+
+.image-links {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.image-links__link {
+  display: flex;
+}
+.image-links__image {
+  padding: 0;
+  margin: 0 0.5rem;
+  height: 2rem;
+  width: auto;
+}
+
+/******* hidden **************/
+/*****************************/
+.hidden {
+  opacity: 0;
+}
+
+.reveal-element {
+  opacity: 0;
+  transform: translateY(2rem);
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+  transition-delay: var(--reveal-delay, 0s);
+
+  &--visible {
+    opacity: 1;
+    transform: none;
+  }
+}

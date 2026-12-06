@@ -1,0 +1,24 @@
+// colors
+
+$primary-color: #143541;
+$primary-accent-color: #60838f;
+$primary-background-color: #ffffff;
+$secondary-color: #b7d5e6;
+$secondary-accent-color: #60838f;
+$secondary-background-color: #245f73;
+$dark-background-color: #1f3b43;
+
+$highlight-color: #f39635;
+$error-color: #e45e4d;
+
+// shadows
+$primary-box-shadow:
+  rgba(0, 0, 0, 0.15) 0px 10px 15px -3px,
+  rgba(0, 0, 0, 0.05) 0px 4px 6px -2px;
+
+// transitions
+$link-transition-time: 0.4s;
+$header-transition-time: 0.4s;
+
+// height of the header
+$header-compact-height: 4rem;

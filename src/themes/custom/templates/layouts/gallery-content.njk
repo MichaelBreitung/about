@@ -1,0 +1,47 @@
+{% from "../macros/get-base-page-url.njk" import getBasePageUrl %}
+{% extends "./main-layout.njk" %}
+{% set baseUrl = getBasePageUrl(domain_name, use_https)  %}
+{% block scripts %}
+  {{ super() }}
+  <script>
+    window.addEventListener("load",function () { 
+      const galleryElement = document.querySelector("mbg-gallery");
+      const viewer = window.mbgGalleryObjects[0].getImageViewer();
+      mibreitGallerySetup(window.mbgGalleryObjects[0], "mbg-images");
+      galleryElement.addEventListener("buy-clicked", function () { mibreitGalleryBuyPrint(viewer); });
+    });
+  </script>
+{% endblock %}
+{% block meta %}
+  {% from "../macros/mibreit-gallery-schema.njk" import mibreit_gallery_schema %}
+  {% set galleryData = gallery | parseJSON %}
+  {{ mibreit_gallery_schema(galleryData, page.url | url | removeFilenameFromPath, getBasePageUrl(domain_name, use_https), german) }}
+{% endblock %}
+{% block before %}
+  {{ before | safe }}
+{% endblock %}
+{% block gallery %}
+  <div class="content pt-large">
+  {% from "../macros/mibreit-gallery-gallery.njk" import createGalleryMarkup %} 
+  {% set galleryData = gallery | parseJSON %}
+  {{ createGalleryMarkup(galleryData, german) }}     
+  </div>
+{% endblock %}
+{% block content %}   
+{% if content %}
+  {% if german is defined %}
+    <h2>Galerie Information</h2>
+  {% else %}
+    <h2>Gallery Info</h2>
+  {% endif %}
+  {{ content | safe }}
+{% endif %}
+{% endblock %}  
+{% block social %}
+<div class="content pb-large">
+  {% from "../macros/social-media-share.njk" import socialMediaShare %}
+  {% set shareUrl = baseUrl + (page.url | url) %}
+  {% set slugifiedTitle = (page_title | slugify ) %}
+  {{ socialMediaShare(social_media_share, shareUrl, slugifiedTitle, getPageImage(baseUrl, page_image), eleventy) }}
+</div>
+{% endblock %}

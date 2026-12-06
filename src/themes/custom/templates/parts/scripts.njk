@@ -1,0 +1,11 @@
+<script src="/scripts/base.js?ver=2.0"></script>
+<script> 
+  base();
+{% if german is defined or page_en is defined %}
+  {% include "./de/script-cookie-consent.njk" %}  
+{% else %}
+  {% include "./en/script-cookie-consent.njk" %}
+{% endif %} 
+  newThemeNavigation();
+  newThemeElementReveal();
+</script>

@@ -1,0 +1,63 @@
+@media (min-width: 600px) {
+  html {
+    font-size: 100%;
+  }
+
+  h1 {
+    font-size: 1.9rem;
+  }
+
+  h2 {
+    font-size: 1.7rem;
+  }
+
+  h3,
+  h4 {
+    font-size: 1.5rem;
+  }
+
+  h5 {
+    font-size: 1.3rem;
+  }
+
+  p {
+    font-size: 1.1rem;
+  }
+
+  small {
+    font-size: 1rem;
+  }
+
+  ol,
+  ul,
+  form,
+  table,
+  input,
+  textarea,
+  button,
+  a.button,
+  input[type="submit"] {
+    font-size: 1.1rem;
+  }
+  table {
+    td,
+    th {
+      font-size: 1.1rem;
+    }
+  }
+}
+
+@media (min-width: 961px) {
+  ul {
+    padding-left: 1.5rem;
+  }
+
+  ol {
+    padding-left: 1.5rem;
+  }
+
+  table {
+    margin-right: 0rem;
+    margin-left: 0rem;
+  }
+}

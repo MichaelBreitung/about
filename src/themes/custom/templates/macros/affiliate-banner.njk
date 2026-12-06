@@ -1,0 +1,13 @@
+{% macro affiliateBanner(affiliate, eleventy ) %}
+  <div class="aligncenterflex mt-normal">
+    {% if affiliate.target %}
+    <a href="{{ affiliate.url }}" target="{{ affiliate.target }}">
+    {% else %}
+    <a href="{{ affiliate.url }}">
+    {% endif %}
+      <img src="{{ affiliate.image }}" alt="{{ affiliate.description }}" class="fluid" loading="lazy"
+            width="{{ affiliate.image_width }}" height="{{ affiliate.image_height }}" {% if eleventy is defined %}eleventy:ignore{% endif %}>
+    </a>
+  </div>
+{% endmacro %}
+

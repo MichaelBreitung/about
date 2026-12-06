@@ -1,0 +1,39 @@
+{% extends "./main-layout.njk" %}
+{% block scripts %}
+  {{ super() }}
+  <script>
+    window.addEventListener("load",function () { 
+      mibreitGallerySetup(window.mbgGalleryObjects[0], "mbg-images", "mbg-thumbs");
+    });
+  </script>
+{% endblock %}
+{% block meta %}
+  {% from "../macros/mibreit-gallery-schema.njk" import mibreit_gallery_schema %}
+  {% set galleryData = gallery | parseJSON %}
+  {{ mibreit_gallery_schema(galleryData, page.url | url | removeFilenameFromPath, getBasePageUrl(domain_name, use_https), german) }}
+{% endblock %}
+{% block before %}
+  {{ before | safe }}
+{% endblock %}
+{% block gallery %}
+  <div class="content">
+  <h1>{{ breadcrumb | safe }}</h1>
+  {% from "../macros/mibreit-gallery-gallery.njk" import createGalleryMarkup %} 
+  {% set galleryData = gallery | parseJSON %}
+  {{ createGalleryMarkup(galleryData, german) }}    
+  </div>
+{% endblock %}
+{% block content %}   
+{% if content %}
+  {{ content | safe }}
+{% endif %}
+{% endblock %}  
+{% block social %}
+<div class="content pb-large">
+  {% from "../macros/social-media-share.njk" import socialMediaShare %}
+  {% set baseUrl = getBasePageUrl(domain_name, use_https)  %}
+  {% set shareUrl = baseUrl + (page.url | url) %}
+  {% set slugifiedTitle = (page_title | slugify ) %}
+  {{ socialMediaShare(social_media_share, shareUrl, slugifiedTitle, getPageImage(baseUrl, page_image), eleventy) }}
+</div>
+{% endblock %}

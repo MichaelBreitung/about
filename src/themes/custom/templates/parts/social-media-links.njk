@@ -1,0 +1,11 @@
+<div class="social-media">
+{% for item_name, item_content in social_media %}
+  {% if item_content.url and item_content.image %}
+    {% if item_content.me %}
+      <a class="social-media__link" rel="me" href="{{item_content.url}}"><img loading="lazy" class="social-media__image" src="{{item_content.image}}" title="{{item_name}}" alt="{{item_name}}" width="32" height="32" {% if eleventy is defined %}eleventy:ignore{% endif %} ></a>
+    {% else %}
+      <a class="social-media__link" href="{{item_content.url}}"><img loading="lazy" class="social-media__image" src="{{item_content.image}}" title="{{item_name}}" alt="{{item_name}}" width="32" height="32" {% if eleventy is defined %}eleventy:ignore{% endif %} ></a>
+    {% endif %}
+  {% endif %}
+{% endfor %}
+</div>

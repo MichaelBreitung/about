@@ -1,0 +1,19 @@
+@import "variables";
+
+// Sits in the normal flow directly beneath the fixed header and sticks to the bottom of the
+// compact header once it is scrolled up to it.
+.select-bar {
+  position: sticky;
+  top: $header-compact-height;
+  z-index: 50;
+  display: flex;
+  justify-content: flex-end;
+  padding: 0.5rem 1rem;
+  margin-top: $header-compact-height;
+
+  select {
+    min-width: 12rem;
+    padding: 0.4rem 0.6rem;
+    border: 0.1rem solid $secondary-accent-color;
+  }
+}

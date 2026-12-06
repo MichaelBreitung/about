@@ -1,0 +1,82 @@
+{% set page_type = "article" %}
+{% from "../macros/get-base-page-url.njk" import getBasePageUrl %}
+{% from "../macros/get-page-image.njk" import getPageImage %}
+{% extends "./main-layout.njk" %}
+{% block meta %}
+{% include "../parts/head-feed.njk" %}
+{% endblock %}
+{% block scripts %}
+{{ super() }} 
+{% include "../parts/mibreit-gallery-article-script.njk" %}
+{% endblock %}
+{% block content %}   
+<article itemscope itemtype="https://schema.org/Article">    
+  <link itemprop="mainEntityOfPage" href="{{ getBasePageUrl(domain_name) }}{{ page.url | url }}" />
+  <h1 itemprop="headline">{{ page_title }}</h1>
+  <p itemprop="author" itemscope itemtype="https://schema.org/Person">
+    {% set categories = categories or [] %}
+    {% if categories.length %}
+      {% for category in categories %}
+        <a href="/blog/category/{{ category | url }}" rel="category">{{ category }}</a>{% if not loop.last %}, {% endif %}
+      {% endfor %}
+      | 
+    {% endif %}
+    by <a rel="author" href="{{page_about.en}}"><span itemprop="name">{{ page_author }}</span></a>
+  </p>
+  <div itemprop="text">{{ content | safe }}</div>
+  <div class="content-navigation mt-large spacing-bottom-large small">
+  {% set prevPost = collections.posts | getPreviousCollectionItem(page) %}
+  {% set nextPost = collections.posts | getNextCollectionItem(page) %}
+  <small>
+    {% if prevPost %}
+      <a href="{{ prevPost.url }}">&laquo; previous</a>
+    {% endif %}
+  </small>
+  <small class="textright">
+    {% if nextPost %}
+      <a href="{{ nextPost.url }}">next &raquo;</a>
+    {% endif %}
+    </small>
+  </div>
+  <div itemprop="image" itemscope itemtype="https://schema.org/ImageObject">
+    <meta itemprop="url" content="{{getPageImage(getBasePageUrl(domain_name), page_image)}}">
+    <meta itemprop="width" content="{{ page_image_width }}">
+    <meta itemprop="height" content="{{ page_image_height }}">
+  </div>
+  <div itemprop="publisher" itemscope itemtype="https://schema.org/Organization">
+    {% if page_author_image | length %}
+    <div itemprop="logo" itemscope itemtype="https://schema.org/ImageObject">
+      <meta itemprop="url" content="{{getPageImage(getBasePageUrl(domain_name), page_author_image)}}">
+      <meta itemprop="width" content="{{page_author_image_width}}">
+      <meta itemprop="height" content="{{page_author_image_height}}">
+    </div>
+    {% endif %}
+    <meta itemprop="name" content="{{page_author}}">
+  </div>
+  {# Set publish and modified dates #}
+  {% set publish_date = page.date %}
+  {% set modified_date = modified or publish_date %}
+  <meta itemprop="datePublished" content="{{ publish_date | date }}" >
+  <meta itemprop="dateModified" content="{{ modified_date | date }}" >
+</article>
+
+{% from "../macros/affiliate-banner.njk" import affiliateBanner %}
+{% if affiliate is defined %}
+{% set matchedAffiliate = page_affiliates.banners | selectAffiliate(affiliate) %}
+{{ affiliateBanner( matchedAffiliate, eleventy ) }}
+{% else %}
+{{ affiliateBanner( page_affiliates.banners | random, eleventy ) }}
+{% endif %}
+{% endblock %}
+{% block prints_available %}
+{% include "../" ~ parts_folder ~ "/prints-available-box.njk" %}
+{% endblock %}
+{% block social %}
+<div class="content pb-large">
+  {% from "../macros/social-media-share.njk" import socialMediaShare %}
+  {% set baseUrl = getBasePageUrl(domain_name, use_https)  %}
+  {% set shareUrl = baseUrl + (page.url | url) %}
+  {% set slugifiedTitle = (page_title | slugify ) %}
+  {{ socialMediaShare(social_media_share, shareUrl, slugifiedTitle, getPageImage(baseUrl, page_image), eleventy) }}
+</div>
+{% endblock %}

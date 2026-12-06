@@ -1,0 +1,18 @@
+---json
+{
+  "layout": null,
+  "permalink": "/sitemap.xml",
+  "eleventyExcludeFromCollections": true
+}
+---
+{%- from "/home/developer/develop/temp/templates/macros/get-base-page-url.njk" import getBasePageUrl %}
+{%- set base = getBasePageUrl(domain_name, use_https) -%}
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<sitemap>
+  <loc>{{ base }}/sitemap-en.xml</loc>
+</sitemap>
+<sitemap>
+  <loc>{{ base }}/sitemap-de.xml</loc>
+</sitemap>
+</sitemapindex>

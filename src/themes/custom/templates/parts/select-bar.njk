@@ -1,0 +1,6 @@
+{% if select_menu and select_menu.elements | length %}
+<div class="select-bar">
+  <label for="mibreit-selector" class="visually-hidden">{{ select_menu.label }}</label>
+  <select id="mibreit-selector" name="mibreit-selector"></select>
+</div>
+{% endif %}

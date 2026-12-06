@@ -1,0 +1,115 @@
+@import "variables";
+
+.footer {
+  flex: 0 1 auto;
+  padding-top: 2rem;
+  padding-bottom: 1rem;
+  width: 100%;
+  background-color: $dark-background-color;
+  color: $secondary-background-color;
+
+  .footer__text {
+    text-align: center;
+  }
+
+  .footer__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  &__separator {
+    width: calc(100% - 2rem);
+    height: 0;
+    margin: 2rem 1rem 0 1rem;
+    border: 0;
+    border-top: 1px solid $secondary-background-color;
+  }
+
+  .footer__link {
+    color: $secondary-accent-color;
+    text-decoration: underline;
+    &:hover {
+      color: $highlight-color;
+    }
+    text-align: center;
+  }
+
+  .footer__image {
+    margin-top: 0.5rem;
+    display: block;
+    max-width: 80%;
+    height: auto;
+  }
+  @media (max-width: 801px) {
+    .footer__text {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+
+      span {
+        opacity: 0;
+        height: 0.25rem;
+        pointer-events: none;
+      }
+    }
+    .footer__link {
+      text-align: right;
+    }
+    .footer__image {
+      max-width: 50%;
+    }
+    .footer__inner {
+      display: flex;
+      flex-direction: row-reverse;
+      justify-content: space-evenly;
+    }
+  }
+}
+
+.footer-box {
+  width: 100%;
+  color: $secondary-color;
+  background-color: $secondary-background-color;
+}
+
+.footer-box__inner {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 0;
+
+  .button {
+    display: inline-block;
+    align-self: center;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    padding: 0.5rem 1rem;
+    color: #ffffff;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    background-color: rgba(255, 255, 255, 0.18);
+    border: 0.1rem solid rgba(255, 255, 255, 0.75);
+    transition:
+      background-color $link-transition-time,
+      transform $link-transition-time;
+
+    &:visited {
+      color: #ffffff;
+    }
+
+    &:hover,
+    &:focus {
+      background-color: rgba(255, 255, 255, 0.3);
+      transform: translateY(-0.2rem);
+    }
+  }
+}
+
+@media (min-width: 961px) {
+  .footer-box__inner {
+    > * {
+      padding-left: 0;
+      padding-right: 0;
+    }
+  }
+}

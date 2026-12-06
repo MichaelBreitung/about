@@ -1,0 +1,11 @@
+{
+  "theme": "homepage/src/themes/custom",
+  "images": ["homepage/src"],
+  "plugins": ["base/plugins/mibreit-gallery", "base/plugins/mibreit-image-before-after"],
+  "baseScripts": ["base/scripts/base"],
+  "basePlugins": [
+    "base/plugins/mibreit-lazy-loader",
+    "base/plugins/mibreit-selector",
+    "base/plugins/mibreit-default-cookie-consent"
+  ]
+}

@@ -1,0 +1,58 @@
+{%- from "../macros/get-base-page-url.njk" import getBasePageUrl %}
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  {%- if use_https %}
+  # redirect to https
+  RewriteCond %{HTTPS} !on [OR]
+  RewriteCond %{HTTP_HOST} !^www\. [NC]
+  RewriteRule ^(.*)$ {{getBasePageUrl(domain_name, use_https)}}/$1 [R=301,L]
+  {%- else %}
+  # redirect to http
+  RewriteCond %{HTTP_HOST} !^www\. [NC]
+  RewriteRule ^(.*)$ {{getBasePageUrl(domain_name, use_https)}}/$1 [R=301,L]
+  {%- endif %}
+</IfModule>
+# caching of images at client
+<filesMatch ".(jpg|jpeg|png|gif|ico)$">
+  Header set Cache-Control "max-age=3888000, public"
+</filesMatch>
+# no caching css and js files at client
+<filesMatch ".(css|js)$">
+  Header set Cache-Control "no-cache"
+</filesMatch>
+# compression of served files
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE application/javascript
+  AddOutputFilterByType DEFLATE application/rss+xml
+  AddOutputFilterByType DEFLATE application/vnd.ms-fontobject
+  AddOutputFilterByType DEFLATE application/x-font
+  AddOutputFilterByType DEFLATE application/x-font-opentype
+  AddOutputFilterByType DEFLATE application/x-font-otf
+  AddOutputFilterByType DEFLATE application/x-font-truetype
+  AddOutputFilterByType DEFLATE application/x-font-ttf
+  AddOutputFilterByType DEFLATE application/x-javascript
+  AddOutputFilterByType DEFLATE application/xhtml+xml
+  AddOutputFilterByType DEFLATE application/xml
+  AddOutputFilterByType DEFLATE font/opentype
+  AddOutputFilterByType DEFLATE font/otf
+  AddOutputFilterByType DEFLATE font/ttf
+  AddOutputFilterByType DEFLATE image/svg+xml
+  AddOutputFilterByType DEFLATE image/x-icon
+  AddOutputFilterByType DEFLATE text/css
+  AddOutputFilterByType DEFLATE text/html
+  AddOutputFilterByType DEFLATE text/javascript
+  AddOutputFilterByType DEFLATE text/plain
+  AddOutputFilterByType DEFLATE text/xml
+  # Remove browser bugs (only needed for really old browsers)
+  BrowserMatch ^Mozilla/4 gzip-only-text/html
+  BrowserMatch ^Mozilla/4\.0[678] no-gzip
+  BrowserMatch \bMSIE !no-gzip !gzip-only-text/html
+  Header append Vary User-Agent
+</IfModule>
+# deny access to JSON and XML files from outside
+<FilesMatch "\.(json)$">
+  Require all denied
+</FilesMatch>
+# handling of not found error pages and permanent redirects
+
+

@@ -1,0 +1,52 @@
+{% from "../macros/get-base-page-url.njk" import getBasePageUrl %}
+{% extends "./main-layout.njk" %}
+{% set baseUrl = getBasePageUrl(domain_name, use_https)  %}
+{% block scripts %}
+  {{ super() }}
+  <script>
+  window.addEventListener("load",function () { 
+    const wall = document.querySelector('mbg-imageswall');
+    const viewer = wall.gallery.getImageViewer();
+    wall.addEventListener("buy-clicked", function() {mibreitGalleryBuyPrint(viewer)});
+
+    new ResizeObserver(function (entries) {
+      wall.imagesWall.updateNrColumns(columnsForWidth(entries[0].contentRect.width));
+    }).observe(wall.parentElement);
+  });
+  </script>
+{% endblock %}
+{% block meta %}
+  {% from "../macros/mibreit-gallery-schema.njk" import mibreit_gallery_schema %}
+  {% set galleryData = gallery | parseJSON %}
+  {{ mibreit_gallery_schema(galleryData, page.url | url | removeFilenameFromPath, getBasePageUrl(domain_name, use_https), german) }}
+{% endblock %}
+{% block before %}
+  {{ before | safe }}
+{% endblock %}
+{% block gallery %}
+  <div class="content full pt-large">
+  {% from "../macros/mibreit-gallery-archive.njk" import createGalleryArchiveMarkup %} 
+  {% set galleryData = gallery | parseJSON %}
+  {{ createGalleryArchiveMarkup(galleryData, german) }}     
+  <script>
+    function columnsForWidth(width) {
+      if (width < 601) {
+        return 2;
+      } else if (width < 961) {
+        return 3;
+      } else if (width < 1281) {
+        return 4;
+      } else {
+        return 5;
+      }
+    }
+
+    // Runs while parsing, before base.js upgrades <mbg-imageswall>,
+    // so the wall is built with the right column count from the start.
+    (function () {
+      const wall = document.querySelector('mbg-imageswall');
+      wall.setAttribute('columns', columnsForWidth(wall.parentElement.getBoundingClientRect().width));
+    })();
+  </script>
+  </div>
+{% endblock %}

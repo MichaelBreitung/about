@@ -1,0 +1,15 @@
+{% extends "./main-layout.njk" %}
+{% block meta %}
+<meta name="robots" content="noindex">
+{% endblock %}
+{% block scripts %}
+  {{ super() }}
+  {% include "../parts/script-mibreit-search.njk" %}
+  {{ scripts | safe }}
+{% endblock %}
+{% block before %}
+  {{ before | safe }}
+{% endblock %}
+{% block content %}   
+  {{ content | safe }}
+{% endblock %}  

@@ -1,0 +1,94 @@
+{
+  "use_https": true,
+  "domain_name": "MichaelBreitung.github.io/about",
+  "page_author": "Michael Breitung",
+  "page_author_twitter": "",
+  "page_author_details": {
+    "street": "",
+    "town": "",
+    "zip": "",
+    "country": "",
+    "phone": ""
+  },
+  "page_name": "About Michael Breitung",
+  "page_contact": {
+    "en": "/contact.html",
+    "de": "/german/contact-ger.html"
+  },
+  "page_fav_icon": "/images/favicon.ico",
+  "page_email": "breitung.michael@gmail.com",
+  "page_author_image": "/images/Michael.jpg",
+  "page_author_image_width": "1024",
+  "page_author_image_height": "1280",
+  "page_default_keywords": "Michael Breitung, Software Engineer, Full Stack Developer, Agentic Development",
+  "page_default_description": "Michael Breitung is a Software Engineer specializing in Full Stack Development and the integration of agentic workflows into applications.",
+  "google_search": "",
+  "analytics": {
+    "google_analytics": ""
+  },
+  "mailer_lite": {
+    "account_id": "",
+    "form_id": "",
+    "webhook_id": ""
+  },
+  "amazon_affiliate": {
+    "us": "",
+    "uk": "",
+    "de": ""
+  },
+  "theme_color": "#ffffff",
+  "apple_touch_icon": "/images/apple-touch/apple-touch-icon.png",
+  "social_media": {
+    "youtube": {
+      "url": "https://www.youtube.com/@mibreit-dev",
+      "image": "/images/social-media-links/youtube.png"
+    },
+    "linkedin": {
+      "url": "https://linkedin.com/in/michael-breitung",
+      "image": "/images/social-media-links/linkedIn.png"
+    }
+  },
+  "social_media_share": {
+    "facebook": {
+      "url": "https://facebook.com/sharer.php",
+      "image": "/images/social-media-share/facebook-share.png"
+    },
+    "twitter": {
+      "url": "https://twitter.com/intent/tweet",
+      "image": "/images/social-media-share/twitter-share.png"
+    },
+    "pinterest": {
+      "url": "https://www.pinterest.com/pin/create/button/",
+      "image": "/images/social-media-share/pinterest-share.png"
+    }
+  },
+  "page_navigation": {
+    "de": [],
+    "en": []
+  },
+  "page_footer": {
+    "de": [],
+    "en": []
+  },
+  "page_about": {
+    "de": "/german/index-ger.html",
+    "en": "/index.html"
+  },
+  "page_cookie_consent": {
+    "de": {
+      "privacy_url": "/german/privacy-policy-ger.html"
+    },
+    "en": {
+      "privacy_url": "/privacy-policy.html"
+    }
+  },
+  "page_privacy_policy": {
+    "de": "",
+    "en": ""
+  },
+  "page_affiliates": {
+    "banners": [],
+    "random": []
+  },
+  "page_blog_categories": []
+}

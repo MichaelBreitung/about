@@ -1,0 +1,30 @@
+@import "variables";
+
+#mbcc__container {
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  bottom: 0;
+  width: 100%;
+  padding: 1rem 0;
+  z-index: 100;
+  color: $secondary-color;
+  background-color: $dark-background-color;
+
+  * {
+    max-width: 60rem;
+  }
+
+  .mbcc__main {
+    display: inline-block;
+    box-sizing: border-box;
+    margin-top: 1rem;
+    padding: 0 1rem;
+
+    &__button {
+      height: unset;
+      padding: 0.5rem 1rem;
+    }
+  }
+}

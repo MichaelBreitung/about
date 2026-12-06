@@ -1,0 +1,82 @@
+{#
+  @param cards - list of objects with image, imageAlt, imageTitle, title,
+                 subtitle (optional, overlay mode only),
+                 description (optional), and cta (text and url) fields
+  @param ariaLabel - accessible name for the grid (optional)
+  @param threeColumns - whether to show the cards in a three-column layout (optional)
+  @param detailed - whether to show the cards in detailed mode (optional)
+#}
+{#
+  Whitespace control is required: the macro is used inside markdown files, and
+  any blank line in the output ends the HTML block, causing markdown-it to wrap
+  the rest in <p> tags and insert <br> (breaks: true).
+#}
+{%- macro cardGrid(cards, ariaLabel, threeColumns, detailed) -%}
+{%- if cards | length -%}
+<div class="card-grid {% if threeColumns %} card-grid--three-columns{% endif %}" role="list"{% if ariaLabel %} aria-label="{{ ariaLabel }}"{% endif %}>
+{%- for card in cards %}
+{{ cardGridCard(card, loop.index, detailed, card.selector) }}
+{%- endfor %}
+</div>
+{%- endif -%}
+{%- endmacro -%}
+
+{#
+  @param cards - list of objects with image, imageAlt, imageTitle, title,
+                 description (optional), and cta (text and url) fields
+  @param ariaLabel - accessible name for the grid (optional)
+#}
+{#
+  Whitespace control is required: the macro is used inside markdown files, and
+  any blank line in the output ends the HTML block, causing markdown-it to wrap
+  the rest in <p> tags and insert <br> (breaks: true).
+#}
+{%- macro cardList(cards, ariaLabel) -%}
+<div class="card-list" role="list"{% if ariaLabel %} aria-label="{{ ariaLabel }}"{% endif %}>
+{%- for card in cards %}
+{{ cardGridCard(card, loop.index, true, card.selector) }}
+{%- endfor %}
+</div>
+{%- endmacro -%}
+
+{#
+  @param card - object with image, imageAlt, imageTitle, title,
+                subtitle (optional, overlay mode only),
+                description (optional), and cta (text and url) fields
+  @param index - position of the card in the grid (optional)
+  @param detailed - whether to show the card in detailed mode (optional)
+  @param cardSelectorClass - additional class for the cards to create selectors
+#}
+{%- macro cardGridCard(card, index, detailed, cardSelectorClass) -%}
+{%- if card.cta and card.cta.url and card.cta.text -%}
+  <div class="reveal-element card-grid__card{% if cardSelectorClass %} {{ cardSelectorClass | replace('.', '') }}{% endif %}" role="listitem"{% if index %} aria-roledescription="card"{% endif %}>
+    {%- if detailed %}
+    <div class="card-grid__image-wrapper">
+      <img class="card-grid__image" src="{{ card.image }}" alt="{{ card.imageAlt or card.title }}" title="{{ card.imageTitle or card.title }}" loading="lazy" width="200" height="200" {% if eleventy is defined %}eleventy:ignore{% endif %}>
+      <div class="card-grid__overlay" aria-hidden="true"></div>
+    </div>
+    <div class="card-grid__content">
+      <div>
+      <h2 class="card-grid__title">{{ card.title }}</h2>
+      {%- if card.description %}
+      <p class="card-grid__description">{{ card.description }}</p>
+      {%- endif %}
+      </div>
+      <a class="card-grid__cta button" href="{{ card.cta.url }}">{{ card.cta.text }}</a>
+    </div>
+    {%- else %}
+    <div class="card-grid__full-image-wrapper">
+      <img class="card-grid__image" src="{{ card.image }}" alt="{{ card.imageAlt or card.title }}" title="{{ card.imageTitle or card.title }}" loading="lazy" width="200" height="200" {% if eleventy is defined %}eleventy:ignore{% endif %}>
+      <div class="card-grid__overlay" aria-hidden="true"></div>
+    </div>
+    <div class="card-grid__overlay-content" aria-hidden="true">
+      <h2 class="card-grid__title">{{ card.title }}</h2>
+      {%- if card.subtitle %}
+      <h3 class="card-grid__subtitle">{{ card.subtitle }}</h3>
+      {%- endif %}
+      <a class="card-grid__cta button" href="{{ card.cta.url }}">{{ card.cta.text }}</a>
+    </div>
+    {%- endif %}
+  </div>
+{%- endif -%}
+{%- endmacro -%}

@@ -1,0 +1,16 @@
+{% if google_search | length %}
+{% set is_german = german is defined %}
+<div class="overlay-navigation__search">
+  <form class="overlay-navigation__search-form" action="{{ '/german/search-ger.html' if is_german else '/search.html' }}" id="google-search-form" method="get" role="search">
+    <button class="overlay-navigation__search-button" type="submit" aria-label="{{ 'Google Suche' if is_german else 'Google Search' }}">{% include "../svgs/search/search.njk" %}</button>
+    <input class="overlay-navigation__search-input" autocomplete="off" name="q" placeholder="{{ 'mit Google suchen' if is_german else 'search with Google' }}" title="{{ 'Suchbegriff eingeben' if is_german else 'Enter search here' }}" type="text">
+  </form>
+  <div class="overlay-navigation__search-privacy" hidden>
+    {% if is_german %}
+      <a href="/german/privacy-policy-ger.html#google_search" title="Hinweise zur Datenübertragung bei der Google™ Suche">Hinweise zur Google™ Suche</a>
+    {% else %}
+      <a href="/privacy-policy.html#google_search" title="Information on data transfer for Google™ search">Information on Google™ search</a>
+    {% endif %}
+  </div>
+</div>
+{% endif %}

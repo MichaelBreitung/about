@@ -1,0 +1,11 @@
+{% extends "./main-layout.njk" %}
+{% block scripts %}
+  {{ super() }}
+  {{ scripts | safe }}
+{% endblock %}
+{% block before %}
+  {{ before | safe }}
+{% endblock %}
+{% block content %}   
+  {{ content | safe }}
+{% endblock %}  

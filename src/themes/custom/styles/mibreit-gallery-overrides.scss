@@ -1,0 +1,65 @@
+@import "variables";
+
+mbg-gallery {
+  // Buttons use padding: 2rem / margin: -2rem to enlarge the hit area, which
+  // overflows the right edge and widens the page. Clip horizontally only, so
+  // vertical shadows stay visible.
+  overflow-x: clip;
+
+  mbg-images {
+    height: 37rem;
+  }
+}
+
+mbg-slideshow {
+  position: relative;
+  aspect-ratio: 1.5;
+  width: 100%;
+  height: auto;
+}
+
+mbg-imageswall {
+  .mbg__img_col,
+  .mbg__img_wall {
+    gap: 0.5rem;
+  }
+}
+
+mbg-slideshow mbg-images {
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+}
+
+mbg-gallery {
+  .mbg__gallery__previous_btn > svg,
+  .mbg__gallery__next_btn > svg,
+  .mbg__gallery__fullscreen_btn > svg,
+  .mbg__gallery__info_btn > svg,
+  .mbg__gallery__shop_btn > svg,
+  .mbg__img_description__exit_btn > svg,
+  .mbg__thumbs_scroller__previous_btn > svg,
+  .mbg__thumbs_scroller__next_btn > svg {
+    fill: $primary-color;
+  }
+  figcaption p {
+    color: $primary-color;
+  }
+  figcaption:before {
+    background-color: $primary-background-color !important;
+    opacity: 0.8 !important;
+  }
+}
+
+@media (min-width: 801px) {
+  mbg-gallery mbg-images {
+    height: 42rem;
+  }
+
+  mbg-imageswall {
+    .mbg__img_col,
+    .mbg__img_wall {
+      gap: 1rem;
+    }
+  }
+}

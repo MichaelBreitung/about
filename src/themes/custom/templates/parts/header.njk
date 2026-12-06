@@ -1,0 +1,101 @@
+{% set language_links = page_navigation.de if german is defined else page_navigation.en %}
+{% set navigation_label = 'Hauptnavigation' if german is defined else 'Main navigation' %}
+{% set primary_links = language_links | rejectattr('secondary') %}
+{% set secondary_links = language_links | selectattr('secondary') %}
+<header class="header header--compact">
+  <div class="header__inner">
+    <a class="header__brand" href="{{ '/german/' if german is defined else '/' }}">
+      <img src="/images/header/logo-square.png" alt="{{ 'Michael Breitung Fotografie' if german is defined else 'Michael Breitung Photography' }}" width="96" height="96" eleventy:ignore>
+      <div class="header__brand__name"><span>MICHAEL BREITUNG</span><span style="font-size: 0.8em">Fullstack Developer</span></div>
+    </a>
+    <div class="header__navigation-spacer"></div>
+    <div style="display: flex; align-items: center; gap: 1rem;">
+    <nav class="header__navigation" aria-label="{{ navigation_label }}">
+      {% for item in primary_links %}
+        <a href="{{ item.url }}" class="header__link{{ ' header__link--active' if page_active_navigation == item.name }}">{{ item.name }}</a>
+      {% endfor %}
+    </nav>
+    <div class="header__actions">
+      {% if page_navigation.cart | length %}
+        <a class="header__icon-link" href="{{ page_navigation.cart.url }}" aria-label="{{ 'Warenkorb' if german is defined else 'Cart' }}" title="{{ 'Einkauf abschließen' if german is defined else 'Finish your purchase' }}">
+          <svg class="cart-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 902.86 902.86" aria-hidden="true" focusable="false">
+            <path d="M671.504,577.829l110.485-432.609H902.86v-68H729.174L703.128,179.2L0,178.697l74.753,399.129h596.751V577.829z M685.766,247.188l-67.077,262.64H131.199L81.928,246.756L685.766,247.188z"/>
+            <path d="M578.418,825.641c59.961,0,108.743-48.783,108.743-108.744s-48.782-108.742-108.743-108.742H168.717c-59.961,0-108.744,48.781-108.744,108.742s48.782,108.744,108.744,108.744c59.962,0,108.743-48.783,108.743-108.744c0-14.4-2.821-28.152-7.927-40.742h208.069c-5.107,12.59-7.928,26.342-7.928,40.742C469.675,776.858,518.457,825.641,578.418,825.641z M209.46,716.897c0,22.467-18.277,40.744-40.743,40.744c-22.466,0-40.744-18.277-40.744-40.744c0-22.465,18.277-40.742,40.744-40.742C191.183,676.155,209.46,694.432,209.46,716.897z M619.162,716.897c0,22.467-18.277,40.744-40.743,40.744s-40.743-18.277-40.743-40.744c0-22.465,18.277-40.742,40.743-40.742S619.162,694.432,619.162,716.897z"/>
+          </svg>
+        </a>
+      {% endif %}
+      {% if german is defined and page_en is defined %}
+        <a class="header__icon-link" href="{{ page_en }}">
+          <img src="/images/navigation/english.svg" alt="Switch to the English version" width="36" height="25">
+        </a>
+      {% elif not german is defined and page_de %}
+        <a class="header__icon-link" href="{{ page_de }}">
+          <img src="/images/navigation/german.svg" alt="Zur deutschen Version wechseln" width="36" height="25">
+        </a>
+      {% endif %}
+      <button class="header__toggle" type="button" aria-expanded="false" aria-controls="overlay-navigation" data-open-label="{{ 'Menü öffnen' if german is defined else 'Open menu' }}" data-close-label="{{ 'Menü schließen' if german is defined else 'Close menu' }}">
+        <span class="header__toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">{{ 'Menü öffnen' if german is defined else 'Open menu' }}</span>
+      </button>
+    </div>
+    </div>
+  </div>
+</header>
+<div class="overlay-navigation" id="overlay-navigation">
+  <div class="overlay-navigation__panel" tabindex="-1" role="dialog" aria-modal="true" aria-label="{{ 'Navigation' if german is defined else 'Navigation' }}">
+    <div class="overlay-navigation__columns">
+      <div class="overlay-navigation__column">
+        <div class="overlay-navigation__heading">{{ 'Entdecken' if german is defined else 'Discover' }}</div>
+        <nav class="overlay-navigation__nav" aria-label="{{ navigation_label }}">  
+          {% if primary_links | length %}
+          {% for item in primary_links %}
+            <a href="{{ item.url }}" class="overlay-navigation__link overlay-navigation__link--primary{{ ' overlay-navigation__link--active' if page_active_navigation == item.name }}">{{ item.name }}</a>  
+          {% endfor %}
+          <hr class="overlay-navigation__separator overlay-navigation__separator--primary">
+          {% endif %}
+          <a href="https://www.mibreit-photo.com" class="overlay-navigation__link overlay-navigation__link--secondary">{% if german is defined %}Meine Fotografie{% else %}My Photography{% endif %}</a>
+          <a href="https://github.com/MichaelBreitung" class="overlay-navigation__link overlay-navigation__link--secondary">{% if german is defined %}Mein GitHub{% else %}My GitHub{% endif %}</a>
+          <a href="https://www.linkedin.com/in/michael-breitung/" class="overlay-navigation__link overlay-navigation__link--secondary">{% if german is defined %}Mein LinkedIn{% else %}My LinkedIn{% endif %}</a>
+          <a href="https://www.certible.com/badge/53fa7a7a-b5fb-4411-8022-61f71e78be49/" class="overlay-navigation__link overlay-navigation__link--secondary">{% if german is defined %}iSAQB Zertifikat{% else %}iSAQB Certificate{% endif %}</a>
+        </nav>
+      </div>
+      <section class="overlay-navigation__column overlay-navigation__latest" aria-labelledby="overlay-navigation-latest-heading">
+        <div class="overlay-navigation__heading" id="overlay-navigation-latest-heading">{{ 'Aktuelle Open-Source-Projekte' if german is defined else 'Latest Open Source Projects' }}</div>
+        <ul class="overlay-navigation__articles">
+          <li class="overlay-navigation__article">
+            <h2><a class="overlay-navigation__article-link" href="https://github.com/MichaelBreitung/mibreit-ai-workflows">AI Development Workflows</a></h2>
+            {% if german is defined %}
+              <p class="overlay-navigation__article-excerpt">Eine Auswahl von Workflows für die KI-gesteuerte Softwareentwicklung, einschließlich eines ideengetriebenen Workflows für die Erstellung erster POCs und eines architekturgetriebenen Workflows, der eine solide Architektur in den Vordergrund stellt.</p>
+            {% else %}
+              <p class="overlay-navigation__article-excerpt">A deployable set of workflows for AI driven software development, including an idea-driven flow for initial POC creation, and an architecture-driven flow putting a solid architecture first.</p>
+            {% endif %}
+          </li>
+          <li class="overlay-navigation__article">
+            <h2><a class="overlay-navigation__article-link" href="https://github.com/MichaelBreitung/mibreit-dev-containers">Custom Development Containers</a></h2>
+            {% if german is defined %}
+              <p class="overlay-navigation__article-excerpt">Ich stelle einsatzbereite Entwicklungscontainer für typische Full-Stack- und Webentwicklungsprojekte bereit. Diese Container bilden die Grundlage meiner OSS-Projekte, da sie eine konsistente Entwicklungsumgebung auf verschiedenen Systemen gewährleisten.</p>
+            {% else %}
+              <p class="overlay-navigation__article-excerpt">I provide ready-to-use development containers for typical full-stack and web development projects. Those containers are the foundation of my OSS projects because they supply a consistent development environment across different systems.</p>
+            {% endif %}
+          </li>
+          <li class="overlay-navigation__article">
+            <h2><a class="overlay-navigation__article-link" href="https://github.com/MichaelBreitung/mibreit-gallery-ts">{% if german is defined %}Optimierte Galerie{% else %}Optimized Gallery{% endif %}</a></h2>
+            {% if german is defined %}
+              <p class="overlay-navigation__article-excerpt">Eine TypeScript-basierte Galerie, die ich entwickelt habe, um meine Fotografie auf <a href="https://www.mibreit-photo.com">meiner Fotografie-Website</a> zu präsentieren. Sie wird derzeit in einem architekturgetriebenen Workflow entwickelt.</p>
+            {% else %}
+              <p class="overlay-navigation__article-excerpt">A TypeScript-based gallery I developed to showcase my photography on <a href="https://www.mibreit-photo.com">my photography website</a>. It is currently developed under an architecture-driven workflow.</p>
+            {% endif %}
+          </li>
+        </ul>
+      </section>
+    </div>
+    <hr class="overlay-navigation__separator">
+    {% if german is defined %}
+    <p class="overlay-navigation__contact">Kontakt: <a href="mailto:{{ page_email }}">{{ page_email }}</a></p>
+    {% else %}  
+    <p class="overlay-navigation__contact">Contact: <a href="mailto:{{ page_email }}">{{ page_email }}</a></p>
+    {% endif %}
+    <hr class="overlay-navigation__separator">
+    {% include "./social-media-links.njk" %}
+  </div>
+</div>
