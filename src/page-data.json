@@ -1,6 +1,7 @@
 {
   "use_https": true,
   "domain_name": "MichaelBreitung.github.io/about",
+  "domain_root_folder": "about",
   "page_author": "Michael Breitung",
   "page_author_twitter": "",
   "page_author_details": {
