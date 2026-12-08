@@ -222,6 +222,15 @@ a.button:focus-visible {
   background-color: $secondary-accent-color;
 }
 
+hr {
+  width: 4rem;
+  height: 0;
+  margin: 1rem auto;
+  border: 0;
+  border-top: 1px solid currentColor;
+  opacity: 0.4;
+}
+
 /******* alignment ***********/
 /*****************************/
 

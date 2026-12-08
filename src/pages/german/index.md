@@ -8,9 +8,11 @@ layout: "layouts/content.njk"
 <div class="card reveal-element">
 <img class="aligncenter fluid" style="max-width: 20rem; " src="/images/Michael.jpg" alt="Michael Breitung">
 
-<p style="text-align: center;"><em>Ich verbinde tiefgehende Engineering-Erfahrung mit den Möglichkeiten intelligenter, agentengesteuerter Software.</em></p>
+Ich bin Diplom-Ingenieur der Elektrotechnik mit Schwerpunkt Informations- und Kommunikationstechnik und habe 20 Jahre Erfahrung in der Entwicklung komplexer Softwaresysteme. Mein Hintergrund umfasst verteilte Systeme, Softwarearchitektur, Full-Stack-Entwicklung und Embedded-Software, mit einem starken Fokus auf die Entwicklung wartbarer Lösungen für anspruchsvolle Anwendungen.
 
-Ich bin Diplom-Ingenieur der Elektrotechnik mit Schwerpunkt Informations- und Kommunikationstechnik und habe 20 Jahre Berufserfahrung als Softwareentwickler. Mein aktueller Fokus liegt auf Full-Stack-Entwicklung und agentischen KI-Systemen.
+In den letzten Jahren habe ich mich zunehmend auf die Konzeption und Entwicklung von LLM-gestützten Anwendungen und agentischen Workflows fokussiert. Ich verbinde ein solides ingenieurwissenschaftliches Fundament mit einer pragmatischen, experimentellen Denkweise und habe Freude daran, neue Technologien in nützliche, produktionsreife Lösungen zu überführen.
+
+<hr>
 
 Mein aktueller technologischer Stack umfasst unter anderem die folgenden Technologien und Werkzeuge:
 
@@ -24,17 +26,19 @@ Mein aktueller technologischer Stack umfasst unter anderem die folgenden Technol
 <div class="card reveal-element">
 <p>08/2024 bis heute</p>
 <h2>Senior Software Engineer at e.solutions GmbH</h2>
-<p>Ich arbeite derzeit an verschiedenen internen Projekten, die sich auf die Erstellung agentischer KI-Systeme und Tools konzentrieren, um Entwicklern in ihrer täglichen Arbeit zu helfen. Typische Aufgaben und Projekte umfassen:</p>
 
-- Design und Implementierung einer KI-Plattform mit Tools und Diensten, die Entwicklern in ihrer täglichen Arbeit helfen. Dazu gehören unter anderem agentische KI-Tools für das Testen von Automotive-UIs und für die automatisierte Trace-Analyse.
-- Erstellung von POCs für zukünftige Themen in unserem Unternehmen, Erforschung neuer Technologien und Tools, insbesondere im Bereich der agentischen KI.
-- Mentoring von Studenten
-<hr class="overlay-navigation__separator">
+Derzeit arbeite ich an der Architektur und Entwicklung KI-gestützter Plattformen und Werkzeuge, die intelligente Automatisierung in Software-Engineering-Workflows bringen. Meine Arbeit verbindet praxisnahe Full-Stack-Entwicklung mit dem Test neuer KI-Technologien, dem Entwurf agentischer Systeme und der Weiterentwicklung technischer Konzepte von ersten Prototypen bis hin zu praktischen Anwendungen.
+
+Zu meinen aktuellen Projekten gehört der Aufbau eines autonomen Trace-Analysesystems, das große Trace-Dateien aus Automotive-Tests analysieren kann. Ausgelöst über Jira-Kommentare, E-Mails oder die API sucht das System in den Traces nach aussagekräftigen Hinweisen auf das beschriebene Verhalten. Mehrere spezialisierte KI-Agenten bilden die Pipeline, die mit einem detaillierten Bericht abschließt.
+
+Das Trace-Analysesystem läuft innerhalb einer Plattform, die ich entworfen und implementiert habe. Diese ist in Kubernetes deployed und enthält Werkzeuge und Services, die Entwickler in ihrer täglichen Arbeit unterstützen. Dazu gehören unter anderem agentische KI-Tools zum Testen von Automotive-UIs mithilfe der Vision-Fähigkeiten von LLMs.
+
+<hr>
 <p>Technologischer Stack:</p>
 
 - Programmiersprachen: TypeScript, Python, Rust
 - Frameworks & Bibliotheken: React, Shoelace, Tailwind, Zustand, TanStack Query, Typia, FastAPI, Pydantic, Pydantic AI, Jinja, OpenAI, Pytest
-- Technologien: Docker, Kubernetes, Helm, vLLM, Keycloak, Ansible, Grafana, Prometheus, Loki, APISIX, PostgreSQL, MongoDB, S3,  ArgoCD
+- Technologien: Docker, Kubernetes, Helm, vLLM, Keycloak, Ansible, Grafana, Prometheus, Loki, APISIX, PostgreSQL, MongoDB, S3, ArgoCD, OpenAPI
 - Versionskontrolle: Git, Bitbucket, Gitlab
 - Arbeitsumgebung: Linux (Ubuntu), VS Code, Dev Containers
 </div>
@@ -42,10 +46,9 @@ Mein aktueller technologischer Stack umfasst unter anderem die folgenden Technol
 <p>01/2023 bis 05/2024</p>
 <h2>Experte bei Elektrobit Automotive GmbH</h2>
 
-- Entwicklung der Architektur eines SaaS-Systems für virtuelle Tests von AUTOSAR-Konfigurationen innerhalb einer AWS-Infrastruktur. Implementierung von Frontend- und Middleware-Komponenten.
-- Treibende Kraft bei der Einführung eines unternehmensweiten Tech-Stacks für Webanwendungen und einer begleitenden Community of Practice.
-- Mentoring von Junior- und Senior-Entwicklern
-<hr class="overlay-navigation__separator">
+Ich war verantwortlich für die Softwarearchitektur und Entwicklung einer cloud-basierten SaaS-Plattform zum virtuellen Testen von Automotive-Konfigurationen. Neben der Implementierung unterschiedlicher Komponenten während des Aufbaus der Plattform habe ich außerdem die Initiative ergriffen, unternehmensweit einen standardisierten Technologie-Stack für die Webanwendungsentwicklung zu etablieren. Durch eine organisationsweite Community of Practice habe ich den Wissensaustausch sowie die technische Ausrichtung gefördert.
+
+<hr>
 <p>Technologischer Stack:</p>
 
 - Programmiersprachen: TypeScript, Python
@@ -58,10 +61,13 @@ Mein aktueller technologischer Stack umfasst unter anderem die folgenden Technol
 <p>10/2020 bis 10/2021</p>
 <h2>Experte bei Elektrobit Automotive GmbH</h2>
 
-- Entwicklung der HMI-Softwarearchitektur in einem internationalen Kundenprojekt mit Ford und VW und technische Leitung eines Teams mit mehr als 20 Entwicklern
-- Entwicklung der HVAC-Softwarearchitektur in einem internationalen Kundenprojekt mit Sony und Implementierung von Embedded-Komponenten für die Verteilung von Touch-Eingaben
-- Mentoring von Junior- und Senior-Entwicklern
-<hr class="overlay-navigation__separator">
+In dieser Rolle habe ich die technische Führungsverantwortung und architektonische Ausrichtung in großen internationalen Automotive-Softwareprojekten übernommen und war verantwortlich für die Gestaltung von HMI-Softwarearchitekturen sowie die Koordination technischer Entscheidungen über mehrere Teams hinweg.
+
+In einem internationalen Kundenprojekt mit Ford und VW war ich technischer Leiter eines Entwicklungsteams mit mehr als 20 Ingenieuren, das an einem Infotainmentsystem der nächsten Generation gearbeitet hat.
+
+Gleichzeitig habe ich ein weiteres Kundenprojekt mit Sony unterstützt, indem ich die HVAC-Softwarearchitektur entworfen und Embedded-Komponenten für die Verteilung von Touch-Eingaben implementiert habe.
+
+<hr>
 <p>Technologischer Stack:</p>
 
 - Programmiersprachen: JavaScript, C, C++
@@ -74,11 +80,9 @@ Mein aktueller technologischer Stack umfasst unter anderem die folgenden Technol
 <p>06/2013 bis 10/2020</p>
 <h2>Senior Software Engineer bei Elektrobit Automotive GmbH</h2>
 
-- Entwicklung neuer Automotive-HMI-Konzepte und -Architekturen
-- Verantwortung für verschiedene Arbeitspakete in HMI-Projekten für Porsche und Bentley
-- Entwicklung von Frontend- und Middleware-Komponenten in HMI-Projekten für Porsche und Bentley
-- Stabilisierung und Weiterentwicklung der Grafikbibliothek in einem HMI-Projekt für Porsche
-<hr class="overlay-navigation__separator">
+Ich habe zur Architektur und Entwicklung komplexer Automotive-HMI-Systeme für Premiumfahrzeughersteller wie Bentley und Porsche beigetragen. Zu meinen Aufgaben gehörten architektonisches Design, die Implementierung von Frontend- und Middleware-Komponenten, die Lösung technischer Probleme sowie die Verantwortung für zentrale Softwarekomponenten in mehreren Projekten.
+
+<hr>
 <p>Technologischer Stack:</p>
 
 - Programmiersprachen: C, C++, Java, Rust, JavaScript, TypeScript
@@ -91,11 +95,9 @@ Mein aktueller technologischer Stack umfasst unter anderem die folgenden Technol
 <p>02/2006 bis 05/2013</p>
 <h2>Softwareentwickler in der Audi Abteilung des Fraunhofer IIS in Erlangen</h2>
 
-- Entwicklung von Netzwerkapplikationen – zum Beispiel Streaming-Lösungen für Internetradio
-- Entwicklung von Multimedia-Applikationen für Windows und macOS 
-- Entwicklung von IPad / IPhone Apps im Rahmen eines EU-Projekts namens Ta2 – Together Anywhere, Anytime
-- Mentoring von Praktikanten
-<hr class="overlay-navigation__separator">
+Die Entwicklung von Multimedia- und Streaming-Anwendungen stand im Mittelpunkt meiner Arbeit in der Audio Abteilung des Fraunhofer IIS. Meine Arbeit umfasste die Entwicklung plattformübergreifender Software, Internet-Radio-Anwendungen und Netzwerkkommunikationslösungen, mit einem starken Fokus auf C++ Entwicklung, Multimedia-Verarbeitung und Anwendungen, die auf verschiedenen Betriebssystemen und Geräten laufen.
+
+<hr>
 <p>Technologischer Stack:</p>
 
 - Programmiersprachen: C, C++, ObjectiveC, Python, JavaScript

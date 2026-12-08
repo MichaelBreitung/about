@@ -9,7 +9,11 @@ layout: "layouts/content.njk"
 
 <p style="text-align: center;"><em>Combining deep engineering experience with the possibilities of intelligent, agent-driven software.</em></p>
 
-I'm a graduate engineer with a diploma in Electrical Engineering - focus on information and communications technology - and 20 years working experience as a software developer. My current focus is on full-stack development and agentic AI systems.
+I'm a graduate engineer with a diploma in Electrical Engineering (Information and Communications Technology) and 20 years of experience building complex software systems. My background spans distributed systems, software architecture, full-stack development, and embedded software, with a strong focus on designing maintainable solutions for demanding real-world applications.
+
+In recent years, I've increasingly focused on designing and building LLM-powered applications and agentic workflows. I combine a solid engineering foundation with a pragmatic, experimental mindset and enjoy turning emerging technologies into useful, production-ready solutions.
+
+<hr>
 
 My current technological stack includes, among others, the following technologies and tools:
 
@@ -23,17 +27,19 @@ My current technological stack includes, among others, the following technologie
 <div class="card reveal-element">
 <p>08/2024 till today</p>
 <h2>Senior Software Engineer at e.solutions GmbH</h2>
-<p>I am currently working on various internal projects focussing on the creation of agentic AI systems and tools to help developers in their daily work. Typical tasks and projects include:</p>
 
-- Design and implementation of an AI platform with tools and services helping developers in their daily work. Included are, among others, agentic AI tools for testing of Automotive UIs and for automated trace analysis.
-- Creation of POCs for future topics at our company, exploring new technologies and tools, especially in the field of agentic AI.
-- Mentoring of students
-<hr class="overlay-navigation__separator">
+I am currently working on the architecture and development of AI-powered platforms and tools that bring intelligent automation into software engineering workflows. My work combines hands-on full-stack development with exploring emerging AI technologies, designing agentic systems, and driving technical concepts from initial prototypes toward practical applications.
+
+My current projects include building an autonomous trace analysis system that can analyze large trace files from automotive tests. Triggered via Jira comments, emails, or its API, the system searches the traces for discriminating evidence of the described behavior. Several specialized AI agents make up the pipeline, which ends with an in-depth report.
+
+The trace analysis system runs within a platform I designed and implemented. It runs within k8s and contains tools and services helping developers in their daily work. Included are, among others, agentic AI tools for testing Automotive UIs using the vision capabilities of LLMs.
+
+<hr>
 <p>Technological Stack:</p>
 
 - Programming Languages: TypeScript, Python, Rust
 - Frameworks & Libraries: React, Shoelace, Tailwind, Zustand, TanStack Query, Typia, FastAPI, Pydantic, Pydantic AI, Jinja, OpenAI, Pytest
-- Technologies: Docker, Kubernetes, Helm, vLLM, Keycloak, Ansible, Grafana, Prometheus, Loki, APISIX, PostgreSQL, MongoDB, S3,  ArgoCD
+- Technologies: Docker, Kubernetes, Helm, Rancher, Kind, vLLM, Keycloak, Ansible, Grafana, Prometheus, Loki, APISIX, PostgreSQL, MongoDB, S3, ArgoCD, OpenAPI
 - Version Control: Git, Bitbucket, Gitlab
 - Working Environment: Linux (Ubuntu), VS Code, Dev Containers
 </div>
@@ -41,10 +47,9 @@ My current technological stack includes, among others, the following technologie
 <p>01/2023 till 05/2024</p>
 <h2>Expert at Elektrobit Automotive GmbH</h2>
 
-- Developing the architecture of a SaaS system for virtual testing of AUTOSAR configurations within an AWS infrastructure. Implementation of frontend and middleware components.
-- Driving force for the introduction of a company-wide tech stack for web applications and an accompanying community of practice.
-- Mentoring of junior and senior developers
-<hr class="overlay-navigation__separator">
+I was responsible for the software architecture and development of a cloud-based SaaS platform for virtual testing of automotive configurations. Alongside hands-on implementation during the build-up of the platform, I also took the initiative to establish a standardized technology stack for web application development across the organization, fostering knowledge sharing and technical alignment through a company-wide community of practice.
+
+<hr>
 <p>Technological Stack:</p>
 
 - Programming Languages: TypeScript, Python
@@ -57,10 +62,13 @@ My current technological stack includes, among others, the following technologie
 <p>10/2020 till 10/2021</p>
 <h2>Expert at Elektrobit Automotive GmbH</h2>
 
-- Developing the HMI software architecture in an international customer project with Ford and VW and technical leadership of a team with more than 20 developers
-- Developing the HVAC software architecture in an international customer project with Sony and implementation of embedded components for the distribution of touch input
-- Mentoring of junior and senior developers
-<hr class="overlay-navigation__separator">
+I provided technical leadership and architectural direction in large-scale international automotive software projects and was responsible for shaping HMI software architectures and coordinating technical decisions across teams. 
+
+In an international customer project with Ford and VW, I was the technical lead for a development team of more than 20 engineers working on a next-generation infotainment system.
+
+At the same time, I supported another customer project with Sony by developing the HVAC software architecture and implementing embedded components for the distribution of touch input.
+
+<hr>
 <p>Technological Stack:</p>
 
 - Programming Languages: JavaScript, C, C++
@@ -73,11 +81,9 @@ My current technological stack includes, among others, the following technologie
 <p>06/2013 till 10/2020</p>
 <h2>Senior Software Engineer at Elektrobit Automotive GmbH</h2>
 
-- Development of new automotive HMI concepts and architectures
-- Responsibility of different working packages in HMI projects for Porsche and Bentley
-- Development of frontend and middleware components in HMI projects for Porsche and Bentley
-- Stabilization and development of the graphic library in an HMI project for Porsche
-<hr class="overlay-navigation__separator">
+I contributed to the architecture and development of complex automotive HMI systems for premium vehicle manufacturers like Bentley and Porsche. My responsibilities covered architectural design, implementation of frontend and middleware components, technical problem-solving, and ownership of key software components across multiple projects.
+
+<hr>
 <p>Technological Stack:</p>
 
 - Programming Languages: C, C++, Java, Rust, JavaScript, TypeScript
@@ -90,11 +96,9 @@ My current technological stack includes, among others, the following technologie
 <p>02/2006 till 05/2013</p>
 <h2>Software Developer in the audio department of the Fraunhofer IIS in Erlangen</h2>
 
-- Development of network applications – for example, steaming solutions for internet radio
-- Development of multimedia applications for Windows and macOS 
-- Development of IPad / IPhone apps as part of an EU project called Ta2 – Together Anywhere, Anytime
-- Mentoring of interns
-<hr class="overlay-navigation__separator">
+Developing networked multimedia and streaming applications was at the core of my work in the audio department of the Fraunhofer IIS. My work involved building cross-platform software, internet radio applications, and network communication solutions, with a strong emphasis on C++ development, multimedia processing, and applications running across different operating systems and devices.
+
+<hr>
 <p>Technological Stack:</p>
 
 - Programming Languages: C, C++, ObjectiveC, Python, JavaScript
