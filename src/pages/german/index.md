@@ -16,7 +16,7 @@ In den letzten Jahren habe ich mich zunehmend auf die Konzeption und Entwicklung
 
 Mein aktueller technologischer Stack umfasst unter anderem die folgenden Technologien und Werkzeuge:
 
-  - Programmiersprachen: TypeScript, Python 
+  - Programmiersprachen: TypeScript, Python, Rust 
   - Frameworks & Bibliotheken: React, Node.js, FastAPI, Pydantic AI, Appium 
   - Testing: Pytest, Vitest, Jest, Puppeteer
   - Technologien: Agentic AI, Docker, Kubernetes, Terraform, AWS, vLLM, Keycloak, Ansible, Grafana, Nginx, PostgreSQL, MongoDB, OpenAPI
@@ -100,10 +100,10 @@ Die Entwicklung von Multimedia- und Streaming-Anwendungen stand im Mittelpunkt m
 <hr>
 <p>Technologischer Stack:</p>
 
-- Programmiersprachen: C, C++, ObjectiveC, Python, JavaScript
+- Programmiersprachen: C, C++, Objective-C, Python, JavaScript
 - Frameworks & Bibliotheken: Qt, HTML, CSS, Ajax, MySQL, CTest
-- Technologien: OpenGL, IOS, TCP, UDP
+- Technologien: OpenGL, iOS, TCP, UDP
 - Versionskontrolle: SVN 
-- Arbeitsumgebung: Visual Studio und XCode unter Windows
+- Arbeitsumgebung: Visual Studio und Xcode unter Windows
 </div>
  

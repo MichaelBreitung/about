@@ -17,7 +17,7 @@ In recent years, I've increasingly focused on designing and building LLM-powered
 
 My current technological stack includes, among others, the following technologies and tools:
 
-  - Programming Languages: TypeScript, Python 
+  - Programming Languages: TypeScript, Python, Rust 
   - Frameworks & Libraries: React, Node.js, FastAPI, Pydantic AI, Appium 
   - Testing: Pytest, Vitest, Jest, Puppeteer
   - Technologies: Agentic AI, Docker, Kubernetes, Terraform, AWS, vLLM, Keycloak, Ansible, Grafana, Nginx, PostgreSQL, MongoDB, OpenAPI
@@ -25,7 +25,7 @@ My current technological stack includes, among others, the following technologie
 - German native speaker, fluent in English
 </div >
 <div class="card reveal-element">
-<p>08/2024 till today</p>
+<p>08/2024 till present</p>
 <h2>Senior Software Engineer at e.solutions GmbH</h2>
 
 I am currently working on the architecture and development of AI-powered platforms and tools that bring intelligent automation into software engineering workflows. My work combines hands-on full-stack development with exploring emerging AI technologies, designing agentic systems, and driving technical concepts from initial prototypes toward practical applications.
@@ -101,9 +101,9 @@ Developing networked multimedia and streaming applications was at the core of my
 <hr>
 <p>Technological Stack:</p>
 
-- Programming Languages: C, C++, ObjectiveC, Python, JavaScript
+- Programming Languages: C, C++, Objective-C, Python, JavaScript
 - Frameworks & Libraries: Qt, HTML, CSS, Ajax, MySQL, CTest
-- Technologies: OpenGL, IOS, TCP, UDP
+- Technologies: OpenGL, iOS, TCP, UDP
 - Version Control: SVN 
-- Working Environment: Visual Studio and XCode under Windows
+- Working Environment: Visual Studio and Xcode under Windows
 </div>
