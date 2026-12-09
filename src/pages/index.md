@@ -30,7 +30,7 @@ My current technological stack includes, among others, the following technologie
 
 I am currently working on the architecture and development of AI-powered platforms and tools that bring intelligent automation into software engineering workflows. My work combines hands-on full-stack development with exploring emerging AI technologies, designing agentic systems, and driving technical concepts from initial prototypes toward practical applications.
 
-My current projects include building an autonomous trace analysis system that can analyze large trace files from automotive tests. Triggered via Jira comments, emails, or its API, the system searches the traces for discriminating evidence of the described behavior. Several specialized AI agents make up the pipeline, which ends with an in-depth report.
+My current projects include building an autonomous trace [analysis system](/projects/trace-analysis.html) that can analyze large trace files from automotive tests. Triggered via Jira comments, emails, or its API, the system searches the traces for discriminating evidence of the described behavior. Several specialized AI agents make up the pipeline, which ends with an in-depth report.
 
 The trace analysis system runs within a platform I designed and implemented. It runs within k8s and contains tools and services helping developers in their daily work. Included are, among others, agentic AI tools for testing Automotive UIs using the vision capabilities of LLMs.
 
