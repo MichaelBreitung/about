@@ -28,7 +28,7 @@ My current technological stack includes, among others, the following technologie
 <p>08/2024 till present</p>
 <h2>Senior Software Engineer at e.solutions GmbH</h2>
 
-I am currently working on the architecture and development of AI-powered platforms and tools that bring intelligent automation into software engineering workflows. My work combines hands-on full-stack development with exploring emerging AI technologies, designing agentic systems, and driving technical concepts from initial prototypes toward practical applications.
+I am currently working on the architecture and development of [AI-powered platforms](/projects/ai-platform.html) and tools that bring intelligent automation into software engineering workflows. My work combines hands-on full-stack development with exploring emerging AI technologies, designing agentic systems, and driving technical concepts from initial prototypes toward practical applications.
 
 My current projects include building an autonomous trace [analysis system](/projects/trace-analysis.html) that can analyze large trace files from automotive tests. Triggered via Jira comments, emails, or its API, the system searches the traces for discriminating evidence of the described behavior. Several specialized AI agents make up the pipeline, which ends with an in-depth report.
 

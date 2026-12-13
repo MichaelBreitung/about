@@ -58,7 +58,7 @@ The platform provides teams with a consistent integration point for using differ
 - **Prefer incremental evolution:** Existing workflows and consumers should not need to change when a new model, service, or integration is added.
 - **Keep services independently deployable:** Components have clear responsibilities and can evolve without becoming coupled through the core API.
 - **Standardize operational concerns:** Access control, monitoring, logging, and resource management follow shared platform patterns.
-- **Abstract model access where practical:** Applications use common integration interfaces while remaining able to account for important differences between model providers and deployment modes.
+- **Abstract integration where practical:** Applications use common interfaces for shared operational concerns while remaining able to account for provider-specific capabilities and deployment differences.
 - **Production readiness by default:** Reliability, observability, access control, and resource usage are architectural requirements rather than concerns added after a workflow is demonstrated.
 
 ## Challenges

@@ -27,7 +27,7 @@ Mein aktueller technologischer Stack umfasst unter anderem die folgenden Technol
 <p>08/2024 bis heute</p>
 <h2>Senior Software Engineer at e.solutions GmbH</h2>
 
-Derzeit arbeite ich an der Architektur und Entwicklung KI-gestützter Plattformen und Werkzeuge, die intelligente Automatisierung in Software-Engineering-Workflows bringen. Meine Arbeit verbindet praxisnahe Full-Stack-Entwicklung mit dem Test neuer KI-Technologien, dem Entwurf agentischer Systeme und der Weiterentwicklung technischer Konzepte von ersten Prototypen bis hin zu praktischen Anwendungen.
+Derzeit arbeite ich an der Architektur und Entwicklung [KI-gestützter Plattformen](/projects/ai-platform-ger.html) und Werkzeuge, die intelligente Automatisierung in Software-Engineering-Workflows bringen. Meine Arbeit verbindet praxisnahe Full-Stack-Entwicklung mit dem Test neuer KI-Technologien, dem Entwurf agentischer Systeme und der Weiterentwicklung technischer Konzepte von ersten Prototypen bis hin zu praktischen Anwendungen.
 
 Zu meinen aktuellen Projekten gehört der Aufbau eines autonomen [Trace-Analysesystems](/projects/trace-analysis-ger.html), das große Trace-Dateien aus Automotive-Tests analysieren kann. Ausgelöst über Jira-Kommentare, E-Mails oder die API sucht das System in den Traces nach aussagekräftigen Hinweisen auf das beschriebene Verhalten. Mehrere spezialisierte KI-Agenten bilden die Pipeline, die mit einem detaillierten Bericht abschließt.
 
