@@ -1,6 +1,6 @@
 ---
 page_canonical: "projects/trace-analysis-ger.html"
-page_active_navigation: "Projects" 
+page_active_navigation: "Projekte"
 permalink: "/projects/trace-analysis-ger.html"
 page_en: "trace-analysis.html"
 german: true

@@ -1,6 +1,6 @@
 ---
 page_canonical: "projects/ai-platform-ger.html"
-page_active_navigation: "Projects" 
+page_active_navigation: "Projekte" 
 permalink: "/projects/ai-platform-ger.html"
 page_en: "ai-platform.html"
 german: true

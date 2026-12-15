@@ -64,8 +64,26 @@
     }
   },
   "page_navigation": {
-    "de": [],
-    "en": []
+    "de": [
+      {
+        "name": "Home",
+        "url": "/german/index.html"
+      },
+      {
+        "name": "Projekte",
+        "url": "/projects/index-ger.html"
+      }
+    ],
+    "en": [
+      {
+        "name": "Home",
+        "url": "/index.html"
+      },
+      {
+        "name": "Projects",
+        "url": "/projects/index.html"
+      }
+    ]
   },
   "page_footer": {
     "de": [],
