@@ -7,7 +7,7 @@ layout: "layouts/content.njk"
 {% from "macros/card-grid.njk" import cardGrid %}
 {% set projectCards = [
   {
-    image: "/projects/images/Trace-Analysis.jpg",
+    image: "/projects/images/trace-analysis.jpg",
     imageAlt: "Trace Analysis",
     imageTitle: "Trace Analysis",
     title: "Agentic Trace Analysis",
@@ -15,7 +15,7 @@ layout: "layouts/content.njk"
     cta: { text: "View Details", url: "/projects/trace-analysis.html" }
   },
   {
-    image: "/projects/images/AI-Platform.jpg",
+    image: "/projects/images/ai-platform.jpg",
     imageAlt: "AI Platform",
     imageTitle: "AI Platform",
     title: "AI Platform",
