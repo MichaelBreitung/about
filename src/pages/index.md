@@ -107,3 +107,35 @@ Developing networked multimedia and streaming applications was at the core of my
 - Version Control: SVN 
 - Working Environment: Visual Studio and Xcode under Windows
 </div>
+<div class="card reveal-element" >
+<p>01/2011 till present</p>
+<h2>Photographer at Michael Breitung Photography</h2>
+
+During weekends and vacation, I spend much of my time photographing landscapes and cityscapes all around the world. I've built an extensive portfolio of high-quality photographs, which I share on my [photography website](https://www.mibreit-photo.com). 
+
+I've developed this homepage over the years to replace WordPress, which I used in the beginning. My current website is built using a custom static homepage builder and a set of libraries I developed to give visitors of my homepage a great viewing experience. Those libraries are available on my [GitHub page](https://github.com/MichaelBreitung) as open-source software.
+
+I also lead a photography workshop in Morocco once a year, where I teach participants how to capture the beauty of the Moroccan desert and its landscapes. On YouTube and through in-depth video tutorials available on my website, I share my knowledge about photography and post-processing techniques.
+
+Below you can find a small collection of my photos.
+<mbg-gallery>
+<mbg-images>
+<img loading="lazy" class="mbll__marker" src="/images/photography/Cadiz-Light.jpg" alt="Dramatic light during sunset in Cadiz, Spain" width="1280" height="853">
+<img loading="lazy" class="mbll__marker" src="/images/photography/Charles-Bridge-Fog.jpg" alt="Foggy Charles Bridge in Prague, Czech Republic" width="1280" height="800">
+<img loading="lazy" class="mbll__marker" src="/images/photography/Desert-Nights.jpg" alt="The Milkyway above the Moroccan Erg Chigaga" width="1280" height="853">
+<img loading="lazy" class="mbll__marker" src="/images/photography/Enchanted.jpg" alt="Beech forest in the German Rhön" width="1280" height="853">
+<img loading="lazy" class="mbll__marker" src="/images/photography/Rappensee-Sunlight.jpg" alt="Sunset at Rappensee, Germany" width="1280" height="853">
+<img loading="lazy" class="mbll__marker" src="/images/photography/Ponta-de-Sao-Lourenco-Rainbow.jpg" alt="Rainbow at Ponta de São Lourenço, Portugal" width="1280" height="854">
+<img loading="lazy" class="mbll__marker" src="/images/photography/Forest-Creature.jpg" alt="Foggy beech forest in the German Rhön" width="1280" height="853">
+</mbg-images>
+</mbg-gallery>
+
+<hr>
+<p>Technological Stack:</p>
+
+- Programming Languages: Python, JavaScript, TypeScript, PHP, Go, Lua
+- Frameworks & Libraries: Node.js, Vite, Puppeteer, Sass, Gulp, 11ty, Nunjucks
+- Technologies: OpenCode, Docker, GitHub Actions, Taskfile
+- Version Control: Git, Github 
+- Working Environment: VS Code, Dev Containers
+</div>

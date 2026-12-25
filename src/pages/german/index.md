@@ -19,7 +19,7 @@ Mein aktueller technologischer Stack umfasst unter anderem die folgenden Technol
   - Programmiersprachen: TypeScript, Python, Rust 
   - Frameworks & Bibliotheken: React, Node.js, FastAPI, Pydantic AI, Appium 
   - Testing: Pytest, Vitest, Jest, Puppeteer
-  - Technologien: Agentic AI, Docker, Kubernetes, Terraform, AWS, vLLM, Keycloak, Ansible, Grafana, Nginx, PostgreSQL, MongoDB, OpenAPI
+  - Technologien: Agentic AI, Docker, Kubernetes, Terraform, AWS, vLLM, Keycloak, Ansible, Grafana, Nginx, PostgreSQL, MongoDB, OpenAPI, Taskfile
   - Methoden & Werkzeuge: Agile (Kanban, Scrum), JIRA
 - Deutsch (Muttersprache), Englisch (fließend)
 </div >
@@ -38,7 +38,7 @@ Das Trace-Analysesystem läuft innerhalb einer Plattform, die ich entworfen und 
 
 - Programmiersprachen: TypeScript, Python, Rust
 - Frameworks & Bibliotheken: React, Shoelace, Tailwind, Zustand, TanStack Query, Typia, FastAPI, Pydantic, Pydantic AI, Jinja, OpenAI, Pytest
-- Technologien: Docker, Kubernetes, Helm, vLLM, Keycloak, Ansible, Grafana, Prometheus, Loki, APISIX, PostgreSQL, MongoDB, S3, ArgoCD, OpenAPI
+- Technologien: Docker, Kubernetes, Helm, vLLM, Keycloak, Ansible, Grafana, Prometheus, Loki, APISIX, PostgreSQL, MongoDB, S3, ArgoCD, OpenAPI, Taskfile
 - Versionskontrolle: Git, Bitbucket, Gitlab
 - Arbeitsumgebung: Linux (Ubuntu), VS Code, Dev Containers
 </div>
@@ -106,4 +106,35 @@ Die Entwicklung von Multimedia- und Streaming-Anwendungen stand im Mittelpunkt m
 - Versionskontrolle: SVN 
 - Arbeitsumgebung: Visual Studio und Xcode unter Windows
 </div>
- 
+<div class="card reveal-element" >
+<p>01/2011 bis heute</p>
+<h2>Fotograf bei Michael Breitung Photography</h2>
+
+An Wochenenden und in den Ferien verbringe ich viel Zeit damit, Landschaften und Stadtansichten auf der ganzen Welt zu fotografieren. Ich habe ein umfangreiches Portfolio hochwertiger Fotografien aufgebaut, das ich auf meiner [Fotografie-Webseite](https://www.mibreit-photo.com) teile.
+
+Ich habe diese Homepage im Laufe der Jahre entwickelt, um WordPress zu ersetzen, das ich anfangs verwendet habe. Meine aktuelle Website ist mit einem benutzerdefinierten statischen Homepage-Builder und einer Reihe von Bibliotheken aufgebaut, die ich entwickelt habe, um den Besuchern meiner Homepage ein optimales Erlebnis zu bieten. Diese Bibliotheken sind auf meiner [GitHub-Seite](https://github.com/MichaelBreitung) als Open-Source-Software verfügbar.
+
+Ich leite auch einmal im Jahr einen Fotografie-Workshop in Marokko, bei dem ich den Teilnehmern beibringe, wie sie die Schönheit der marokkanischen Wüste und ihrer Landschaften einfangen können. Auf YouTube und durch ausführliche Video-Tutorials auf meiner Website teile ich mein Wissen über Fotografie und Nachbearbeitungstechniken.
+
+Unten finden Sie eine kleine Sammlung meiner Fotos.
+<mbg-gallery>
+<mbg-images>
+<img loading="lazy" class="mbll__marker" src="/images/photography/Cadiz-Light.jpg" alt="Dramatisches Licht während des Sonnenuntergangs in Cadiz, Spanien" width="1280" height="853">
+<img loading="lazy" class="mbll__marker" src="/images/photography/Charles-Bridge-Fog.jpg" alt="Neblige Karlsbrücke in Prag, Tschechische Republik" width="1280" height="800">
+<img loading="lazy" class="mbll__marker" src="/images/photography/Desert-Nights.jpg" alt="Die Milchstraße über dem marokkanischen Erg Chigaga" width="1280" height="853">
+<img loading="lazy" class="mbll__marker" src="/images/photography/Enchanted.jpg" alt="Buchenwald in der deutschen Rhön" width="1280" height="853">
+<img loading="lazy" class="mbll__marker" src="/images/photography/Rappensee-Sunlight.jpg" alt="Sonnenuntergang am Rappensee, Deutschland" width="1280" height="853">
+<img loading="lazy" class="mbll__marker" src="/images/photography/Ponta-de-Sao-Lourenco-Rainbow.jpg" alt="Regenbogen an der Ponta de São Lourenço, Portugal" width="1280" height="854">
+<img loading="lazy" class="mbll__marker" src="/images/photography/Forest-Creature.jpg" alt="Nebliger Buchenwald in der deutschen Rhön" width="1280" height="853">
+</mbg-images>
+</mbg-gallery>
+
+<hr>
+<p>Technologischer Stack:</p>
+
+- Programmiersprachen: Python, JavaScript, TypeScript, PHP, Go, Lua
+- Frameworks & Bibliotheken: Node.js, Vite, Puppeteer, Sass, Gulp, 11ty, Nunjucks
+- Technologien: OpenCode, Docker, GitHub Actions, Taskfile
+- Versionskontrolle: Git, Github 
+- Arbeitsumgebung: VS Code, Dev Containers
+</div>

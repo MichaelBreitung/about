@@ -6,6 +6,7 @@
   "basePlugins": [
     "base/plugins/mibreit-lazy-loader",
     "base/plugins/mibreit-selector",
-    "base/plugins/mibreit-default-cookie-consent"
+    "base/plugins/mibreit-default-cookie-consent",
+    "base/plugins/mibreit-gallery"
   ]
 }
